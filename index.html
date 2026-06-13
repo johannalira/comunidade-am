@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ComunidadeAM - Encontre Eventos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="home-page">
+    <header>
+        <a href="index.html" class="logo">Comunidade<span>AM</span></a>
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="perfil.html">Conta</a>
+
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Conectando você aos melhores eventos locais</h1>
+        <p>Cultura, esporte e comunidade no coração do Amazonas.</p>
+        <div class="search-bar">
+            <input type="text" id="search-input" placeholder="Busque por nome do evento...">
+        </div>
+    </section>
+
+    <section class="categorias">
+        <button class="cat-btn active" data-cat="Todos">Todos</button>
+        <button class="cat-btn" data-cat="Cultura">Cultura</button>
+        <button class="cat-btn" data-cat="Esporte">Esporte</button>
+        <button class="cat-btn" data-cat="Educação">Educação</button>
+        <button class="cat-btn" data-cat="Saúde">Saúde</button>
+        <button class="cat-btn" data-cat="Comunidade">Comunidade</button>
+        <button class="cat-btn" data-cat="Gastronomia">Gastronomia</button>
+    </section>
+
+    <main class="container">
+        <div class="eventos-grid" id="lista-eventos">
+            </div>
+    </main>
+
+    <script src="app.js"></script>
+    <footer>
+    <div class="footer-container">
+
+        <div class="footer-brand">
+            <h2>Agenda Cultural</h2>
+            <p>Descubra eventos, shows e experiências em Manaus.</p>
+        </div>
+
+        <div class="footer-links">
+            <h3>Links rápidos</h3>
+            <a href="#">Início</a>
+            <a href="#">Eventos</a>
+            <a href="#">Categorias</a>
+            <a href="#">Contato</a>
+        </div>
+
+        <div class="footer-newsletter">
+            <h3>Fica por dentro</h3>
+            <p>Recebe novidades de eventos direto no teu email.</p>
+            <input type="email" placeholder="Seu email">
+            <button>Inscrever</button>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 Plataforma Digital para Divulgação de Eventos Culturais em
+Manaus</p>
+    </div>
+</footer>
+</body>
+</html>

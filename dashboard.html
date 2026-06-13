@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Painel do Organizador - ComunidadeAM</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="dashboard-page">
+    <header>
+        <a href="index.html" class="logo">Comunidade<span>AM</span></a>
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="dashboard.html" style="color: var(--amarelo-regional);">Área do Organizador</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h1 style="color: var(--verde-floresta); margin-bottom: 2rem;">Gestão de Eventos</h1>
+        
+        <div class="dashboard-grid">
+            <div class="sidebar">
+                <h3>Criar Novo Evento</h3>
+                <form id="form-evento" style="margin-top: 1rem;">
+                    <div class="form-group">
+                        <label>Título do Evento</label>
+                        <input type="text" id="titulo" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Categoria</label>
+                        <select id="categoria" required>
+                            <option value="Cultura">Cultura</option>
+                            <option value="Esporte">Esporte</option>
+                            <option value="Educação">Educação</option>
+                            <option value="Saúde">Saúde</option>
+                            <option value="Comunidade">Comunidade</option>
+                            <option value="Gastronomia">Gastronomia</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Data</label>
+                        <input type="date" id="data" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Horário</label>
+                        <input type="time" id="hora" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Endereço Completo</label>
+                        <input type="text" id="endereco" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Nome do Organizador</label>
+                        <input type="text" id="organizador" required>
+                    </div>
+                    <div class="form-group">
+                        <label>URL da Imagem</label>
+                        <input type="url" id="imagem" placeholder="https://link-da-imagem.com/img.jpg">
+                    </div>
+                    <div class="form-group">
+                        <label>Descrição</label>
+                        <textarea id="descricao" rows="4" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary" style="width: 100%;">Cadastrar Evento</button>
+                </form>
+            </div>
+
+            <div class="table-container">
+                <h3 style="margin-bottom: 1rem;">Meus Eventos Cadastrados</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Título</th>
+                            <th>Data</th>
+                            <th>Inscritos</th>
+                            <th>Ações</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tabela-eventos">
+                        </tbody>
+                </table>
+            </div>
+        </div>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>

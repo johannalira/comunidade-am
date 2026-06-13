@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalhes do Evento - ComunidadeAM</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="detalhe-page">
+    <header>
+        <a href="index.html" class="logo">Comunidade<span>AM</span></a>
+        <nav class="nav-links">
+            <a href="index.html" class="btn btn-outline">Voltar ao Início</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <div class="evento-detalhe-layout">
+            
+            <div class="detalhe-principal">
+                <img id="evt-img" src="" alt="Capa do Evento" class="evento-detalhe-img" onerror="this.onerror=null; this.src='https://via.placeholder.com/800x400?text=Sem+Imagem'">
+                
+                <h1 id="evt-titulo" style="color: var(--primaria); font-size: 2.5rem; margin-bottom: 1.5rem; line-height: 1.2;">Carregando evento...</h1>
+                
+                <h3 style="color: var(--destaque); margin-bottom: 1rem; font-size: 1.5rem;">Sobre o Evento</h3>
+                <p id="evt-desc" style="color: #444; font-size: 1.1rem; line-height: 1.8; text-align: justify; white-space: pre-wrap;"></p>
+            </div>
+
+            <aside class="detalhe-sidebar">
+                <div class="card" style="padding: 2rem; border-top: 5px solid var(--secundaria); position: sticky; top: 20px;">
+                    <h3 style="margin-bottom: 1.5rem; border-bottom: 1px solid var(--cinza); padding-bottom: 0.5rem; color: var(--primaria);">Informações</h3>
+                    
+                    <div style="margin-bottom: 1.5rem; display: flex; align-items: flex-start; gap: 10px;">
+                        <span style="font-size: 1.5rem;"></span>
+                        <div>
+                            <strong style="display: block; color: var(--primaria);">Data e Hora</strong>
+                            <span id="evt-data" style="color: #555;"></span>
+                        </div>
+                    </div>
+
+                    <div style="margin-bottom: 1.5rem; display: flex; align-items: flex-start; gap: 10px;">
+                        <span style="font-size: 1.5rem;"></span>
+                        <div>
+                            <strong style="display: block; color: var(--primaria);">Localização</strong>
+                            <span id="evt-local" style="color: #555;"></span>
+                        </div>
+                    </div>
+
+                    <div style="margin-bottom: 2rem; display: flex; align-items: flex-start; gap: 10px;">
+                        <span style="font-size: 1.5rem;"></span>
+                        <div>
+                            <strong style="display: block; color: var(--primaria);">Organização</strong>
+                            <span id="evt-org" style="color: #555;"></span>
+                        </div>
+                    </div>
+                    
+                    
+                </div>
+            </aside>
+
+        </div>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>

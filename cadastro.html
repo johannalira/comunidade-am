@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro - ComunidadeAM</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="cadastro-page">
+    <header>
+        <a href="index.html" class="logo">Comunidade<span>AM</span></a>
+    </header>
+
+    <main class="container">
+        <div class="card form-container">
+            <div class="auth-header">
+                <h2>Crie sua Conta</h2>
+                <p>Escolha como você quer usar a plataforma</p>
+            </div>
+            
+            <form id="form-cadastro">
+                <div class="selecao-perfil">
+                    <label class="perfil-card">
+                        <input type="radio" name="tipo-conta" value="comum" checked required>
+                        <div class="perfil-conteudo">
+                            <span class="icone"></span>
+                            <h4>Participante</h4>
+                            <p>Quero encontrar e ir a eventos</p>
+                        </div>
+                    </label>
+
+                    <label class="perfil-card">
+                        <input type="radio" name="tipo-conta" value="organizador">
+                        <div class="perfil-conteudo">
+                            <span class="icone"></span>
+                            <h4>Organizador</h4>
+                            <p>Quero divulgar meus eventos</p>
+                        </div>
+                    </label>
+                </div>
+
+                <div class="form-group">
+                    <label>E-mail</label>
+                    <input type="email" id="email" placeholder="seu@email.com" required>
+                </div>
+                
+                <div class="form-group">
+                    <label>Senha</label>
+                    <input type="password" id="senha" placeholder="Crie uma senha segura" required>
+                </div>
+
+                <button type="submit" class="btn btn-primary" style="width: 100%; font-size: 1.1rem; margin-top: 1rem;">Criar Minha Conta</button>
+                
+                <div class="auth-footer">
+                    <p>Já tem uma conta? <a href="#" onclick="alert('Tela de login seria carregada aqui!')">Faça login</a></p>
+                </div>
+            </form>
+        </div>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
